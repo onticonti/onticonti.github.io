@@ -1,0 +1,7 @@
+{
+  "name": "Sevgili Simülatörü™",
+  "description": "A humorous, satirical relationship simulator for Gen Z. Play mini-games, fail at love, and share your most embarrassing anonymous relationship stories.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
